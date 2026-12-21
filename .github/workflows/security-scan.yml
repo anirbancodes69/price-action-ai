@@ -46,7 +46,7 @@ jobs:
       - name: Exception checker tests
         run: python3 -I -m unittest discover -s .github/scripts -p "test_*.py"
 
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2.40.0
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2.41.0
         with:
           php-version: "8.4"
           tools: composer:v2
@@ -55,7 +55,7 @@ jobs:
         working-directory: backend
         run: composer audit --locked --no-interaction
 
-      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: pip-audit (engine runtime dependencies)
         working-directory: python-engine
         run: |
